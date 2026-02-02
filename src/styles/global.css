@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta extraída del logo */
+  --color-background: #0a0a0a;     /* Casi negro para fondo premium */
+  --color-surface: #111827;        /* Gris muy oscuro (Cool Gray 900) */
+  
+  --color-brand-navy: #0F1E31;     /* El Azul Marino oscuro del logo */
+  --color-brand-orange: #E85D04;   /* El Naranja vibrante del logo */
+  --color-brand-grey: #6B7280;     /* El Gris del texto "UNLIMITED" */
+
+  --color-text-main: #F3F4F6;      /* Blanco roto para textos */
+  --color-text-muted: #9CA3AF;     /* Gris suave para subtítulos */
+
+  /* Tipografías */
+  --font-sans: 'Manrope', sans-serif;
+  --font-display: 'Oswald', sans-serif;
+
+  /* Animaciones */
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  /* Títulos gigantes */
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+  }
+}
+
+/* Scrollbar invisible */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
